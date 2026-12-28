@@ -10,7 +10,7 @@ namespace SOLIDprinciples;
 public class GameGuessTheNumber
 {
     // TODO VS 25122026 возможно не нужно.
-    private IPlayerService _playerService;
+    private static IPlayerService _playerService;
     private int selectedPlayer = 0;
     private Dictionary<int, string> playerNumber = new Dictionary<int, string>();
     private static readonly Random _random = new();
