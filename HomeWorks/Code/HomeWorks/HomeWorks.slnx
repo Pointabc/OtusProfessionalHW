@@ -3,4 +3,5 @@
   <Project Path="MyPatternPrototype/MyPatternPrototype.csproj" Id="6948dc81-3347-4dcb-9f1e-4c716daa47fb" />
   <Project Path="PatternPrototype/PatternPrototype.csproj" Id="2253b69a-cba7-4f78-a2c3-e58cec4373ed" />
   <Project Path="ReadFilesAsync/ReadFilesAsync.csproj" />
+  <Project Path="SOLIDprinciples/SOLIDprinciples.csproj" />
 </Solution>
